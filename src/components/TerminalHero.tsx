@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect, useRef } from "react";
-import { Terminal as TerminalIcon, Maximize2, Minimize2, Circle } from "lucide-react";
+import { Terminal as TerminalIcon, Circle } from "lucide-react";
 
 interface TerminalLine {
   text: string;
@@ -92,7 +92,7 @@ export default function TerminalHero() {
       case "contact":
         newLines.push(
           { text: "CONTACT CHANNELS:", type: "output" },
-          { text: "  - Email:    sachin.patel@email.com", type: "output" },
+          { text: "  - Email:    imsachinp20@gmail.com", type: "output" },
           { text: "  - Phone:    (404) 555-0142", type: "output" },
           { text: "  - Location: Royal Palm Beach, FL (Open to Hybrid/Remote)", type: "output" },
           { text: "  - LinkedIn: linkedin.com/in/sachinpatel", type: "output" }

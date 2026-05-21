@@ -1,4 +1,4 @@
-import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
+import { describe, it, expect, vi, beforeEach } from "vitest";
 import { render, screen, fireEvent } from "@testing-library/react";
 import ProfileCard from "../ProfileCard";
 
@@ -19,9 +19,9 @@ describe("ProfileCard Component", () => {
     render(<ProfileCard />);
     expect(screen.getByText("Royal Palm Beach, FL")).toBeInTheDocument();
     
-    const mailLink = screen.getByRole("link", { name: "sachin.patel@email.com" });
+    const mailLink = screen.getByRole("link", { name: "imsachinp20@gmail.com" });
     expect(mailLink).toBeInTheDocument();
-    expect(mailLink).toHaveAttribute("href", "mailto:sachin.patel@email.com");
+    expect(mailLink).toHaveAttribute("href", "mailto:imsachinp20@gmail.com");
 
     expect(screen.getByText("(404) 555-0142")).toBeInTheDocument();
     expect(screen.getByText("SOC 2, SOX, PCI-DSS Audit-Ready")).toBeInTheDocument();

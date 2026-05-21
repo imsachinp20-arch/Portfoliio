@@ -1,6 +1,6 @@
 "use client";
 
-import { MapPin, Mail, Phone, Calendar, Download, Shield } from "lucide-react";
+import { MapPin, Mail, Phone, Download, Shield } from "lucide-react";
 
 export default function ProfileCard() {
   const handleDownload = () => {
@@ -50,8 +50,8 @@ export default function ProfileCard() {
           </div>
           <div className="flex items-center space-x-2.5">
             <Mail className="h-3.5 w-3.5 text-slate-500" />
-            <a href="mailto:sachin.patel@email.com" className="hover:text-neon-blue transition-colors">
-              sachin.patel@email.com
+            <a href="mailto:imsachinp20@gmail.com" className="hover:text-neon-blue transition-colors">
+              imsachinp20@gmail.com
             </a>
           </div>
           <div className="flex items-center space-x-2.5">
@@ -71,7 +71,7 @@ export default function ProfileCard() {
         className="w-full mt-6 flex items-center justify-center space-x-2 bg-slate-950 hover:bg-slate-900 border border-slate-800 hover:border-neon-green text-slate-100 hover:text-neon-green px-4 py-2.5 rounded font-mono text-xs transition-all shadow-glow hover:shadow-glow-green"
       >
         <Download className="h-3.5 w-3.5" />
-        <span>cat resume_sachin.docx</span>
+        <span>resume.docx</span>
       </button>
     </div>
   );

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Play, CheckCircle2, RotateCw, AlertTriangle, Terminal } from "lucide-react";
+import { CheckCircle2, RotateCw, Terminal } from "lucide-react";
 
 interface Step {
   id: number;
@@ -108,7 +108,7 @@ export default function PipelineStatus() {
 
       {/* Visual Pipeline Graph */}
       <div className="space-y-3.5 mb-5 flex-1 justify-center flex flex-col">
-        {steps.map((step, idx) => (
+        {steps.map((step) => (
           <div key={step.id} className="flex items-center justify-between font-mono text-xs">
             <div className="flex items-center space-x-3">
               {step.status === "success" && (

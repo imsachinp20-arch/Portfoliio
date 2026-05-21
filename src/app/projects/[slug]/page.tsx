@@ -4,7 +4,7 @@ import { useParams } from "next/navigation";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { ArrowLeft, Terminal, AlertTriangle, ShieldCheck, CheckCircle2, ChevronRight, FileCode } from "lucide-react";
+import { ArrowLeft, Terminal, AlertTriangle, ShieldCheck, CheckCircle2, FileCode } from "lucide-react";
 
 interface ProjectData {
   title: string;
@@ -272,7 +272,7 @@ export default function ProjectPage() {
 
             {/* Simulated Architectural Block */}
             <div className="bg-brand-terminal border border-slate-850 rounded p-4 font-mono text-xs space-y-1 overflow-x-auto leading-relaxed text-slate-400">
-              <span className="text-slate-500 font-bold block mb-2">// DECLARATIVE WORKLOAD CONFIGURATION OVERVIEW</span>
+              <span className="text-slate-500 font-bold block mb-2">{"// DECLARATIVE WORKLOAD CONFIGURATION OVERVIEW"}</span>
               <div>
                 <span className="text-neon-blue">apiVersion:</span> apps/v1
               </div>
@@ -289,7 +289,7 @@ export default function ProjectPage() {
                 <span className="text-neon-blue">annotations:</span>
               </div>
               <div className="pl-8 text-slate-500">
-                azure.workload.identity/use: <span className="text-neon-green">"true"</span>
+                azure.workload.identity/use: <span className="text-neon-green">&quot;true&quot;</span>
               </div>
               <div>
                 <span className="text-neon-blue">spec:</span>

@@ -83,7 +83,7 @@ export default function Header() {
             className="flex items-center space-x-1.5 px-3 py-1.5 rounded border border-slate-700 bg-brand-surface text-xs sm:text-sm font-mono text-slate-200 hover:border-neon-green hover:text-neon-green transition-all shadow-glow hover:shadow-glow-green"
           >
             <FileText className="h-3.5 w-3.5" />
-            <span className="hidden sm:inline">cat resume.docx</span>
+            <span className="hidden sm:inline">resume.docx</span>
             <span className="inline sm:hidden">resume</span>
           </a>
         </nav>

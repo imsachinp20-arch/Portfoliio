@@ -32,16 +32,16 @@ describe("Footer Component", () => {
     expect(screen.getByText("env:staging")).toBeInTheDocument();
   });
 
-  it("displays correct build time client-side", () => {
+  it("displays correct build time client-side", async () => {
     const today = new Date().toISOString().split("T")[0];
     render(<Footer />);
-    expect(screen.getByText(`Built: ${today}`)).toBeInTheDocument();
+    expect(await screen.findByText(`Built: ${today}`)).toBeInTheDocument();
   });
 
-  it("displays environment build time if set", () => {
+  it("displays environment build time if set", async () => {
     vi.stubEnv("NEXT_PUBLIC_BUILD_TIME", "2026-05-20");
     render(<Footer />);
-    expect(screen.getByText("Built: 2026-05-20")).toBeInTheDocument();
+    expect(await screen.findByText("Built: 2026-05-20")).toBeInTheDocument();
   });
 
   it("contains copyright notice with current year", () => {

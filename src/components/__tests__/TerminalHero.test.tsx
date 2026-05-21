@@ -86,7 +86,7 @@ describe("TerminalHero Component", () => {
     fireEvent.keyDown(input, { key: "Enter", code: "Enter" });
 
     expect(screen.getByText("CONTACT CHANNELS:")).toBeInTheDocument();
-    expect(screen.getByText(/sachin.patel@email.com/)).toBeInTheDocument();
+    expect(screen.getByText(/imsachinp20@gmail.com/)).toBeInTheDocument();
   });
 
   it("handles 'clear' command correctly", () => {

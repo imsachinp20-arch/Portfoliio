@@ -9,7 +9,10 @@ export default function Footer() {
   useEffect(() => {
     // Generate build time client-side if env is missing, otherwise use build time
     const time = process.env.NEXT_PUBLIC_BUILD_TIME || new Date().toISOString().split("T")[0];
-    setBuildTime(time);
+    const timer = setTimeout(() => {
+      setBuildTime(time);
+    }, 0);
+    return () => clearTimeout(timer);
   }, []);
 
   const commitSha = process.env.NEXT_PUBLIC_COMMIT_SHA || "8f7a9d2";
